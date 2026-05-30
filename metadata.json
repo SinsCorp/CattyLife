@@ -1,0 +1,6 @@
+{
+  "name": "CattyLife",
+  "description": "A warm, cozy, and safe social space for cat lovers. Discover cat-friendly cafes, clinics, and shops, share micro-stories of feline companions, and chat with local cat parents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
